@@ -5,7 +5,10 @@
 struct Controls {
   union {
     uint8_t buttons[3];
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wpedantic"
     struct {
+#pragma GCC diagnostic pop
       uint8_t         //
           btn_1 : 1,  ///<
           btn_2 : 1,  ///<
@@ -35,7 +38,10 @@ struct Controls {
   };
   union {
     uint16_t axis[8];
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wpedantic"
     struct {
+#pragma GCC diagnostic pop
       uint16_t      //
           Throttle, ///
           Alieron,  ///
