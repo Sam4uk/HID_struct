@@ -43,9 +43,9 @@ struct Controls {
     struct {
 #pragma GCC diagnostic pop
       uint16_t      //
-          Throttle, ///
           Alieron,  ///
           Elevator, ///
+          Throttle, ///
           Rudder,   ///
           _A,       ///
           _B,       ///
